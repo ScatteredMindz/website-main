@@ -75,7 +75,7 @@ Revised the same day after feedback, modelled on Biograph's layouts but in this 
 - [x] Placeholder photography in place (Pexels 4047146, 6326375, 30742916, 29117203, plus a directory headshot).
 - [ ] Replace placeholders with real photography, starting with a high-resolution headshot the clinic owns. See `assets/img/README.md`.
 - [ ] Get Dr. Raisoni to confirm his bio, credentials and letter. Placeholder copy is marked `DRAFT` in the HTML.
-- [ ] Form delivery: requests are addressed to sanjay@thefounders.clinic, and the domain's mail settings forward that inbox to his Gmail. Until `FORM_ENDPOINT` in `js/main.js` is set (Formspree or Web3Forms), the form opens the visitor's email app with the request pre-filled.
+- [ ] Form delivery: requests are addressed to sanjayraisonimd@thefounders.clinic, and the domain's mail settings forward that inbox to his Gmail. Until `FORM_ENDPOINT` in `js/main.js` is set (Formspree or Web3Forms), the form opens the visitor's email app with the request pre-filled.
 - [ ] Add Privacy Policy and Terms pages before launch.
 - [ ] Have the clinic confirm the 19 tests on tests.html, and which are done at home or by partners.
 - [ ] Have the clinic confirm the joining details on membership.html (reply time, call length, no charge, start time), which are marked `DRAFT`.

@@ -126,7 +126,7 @@ if (steps.length && !canHover) {
    While it's empty, the form opens the visitor's email app with the
    request pre-filled, so nothing is lost and nothing is faked.
    ------------------------------------------------------------------------ */
-const CLINIC_INBOX = "sanjay@thefounders.clinic";
+const CLINIC_INBOX = "sanjayraisonimd@thefounders.clinic";
 const FORM_ENDPOINT = "";
 
 const form = document.querySelector("[data-request-form]");
