@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Sanjay Raisoni — Founders Clinic</title>
+  <meta name="description" content="Dr. Sanjay Raisoni, internal medicine physician and founder of Founders Clinic, a longevity practice in the San Francisco Bay Area.">
+  <meta name="theme-color" content="#F4F0EA">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=Lexend+Exa:wght@200..400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/care-tamalpais.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation. Shared markup: keep in step across all pages. -->
+  <header class="nav" data-nav>
+    <div class="wrap nav__inner">
+      <a class="mark nav__mark" href="index.html" aria-label="Founders Clinic, home">Founders <span>Clinic</span></a>
+      <div class="nav__actions">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle><span data-menu-label>Menu</span><span class="nav__toggle-icon" aria-hidden="true"></span></button>
+        <a class="button" href="membership.html#request"><span class="nav__cta-long">Request an introduction</span><span class="nav__cta-short">Enquire</span></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" data-menu inert>
+    <nav class="wrap" aria-label="Site">
+      <ul class="menu__list">
+        <li><a class="menu__link" href="index.html">Home</a></li>
+        <li><a class="menu__link" href="how-it-works.html">How it works</a></li>
+        <li><a class="menu__link" href="tests.html">Tests</a></li>
+        <li><a class="menu__link" href="membership.html">Membership</a></li>
+        <li><a class="menu__link" href="physician.html" aria-current="page">Physician</a></li>
+      </ul>
+      <p class="menu__foot"><span>San Francisco Bay Area</span><a href="membership.html#request">Request an introduction</a></p>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- DRAFT: all copy on this page needs Dr. Raisoni's review and approval. -->
+
+    <!-- Opening: name, then his portrait resting in a wide landscape. -->
+    <section class="page-open" aria-labelledby="doctor-title">
+      <div class="wrap">
+        <h1 class="page-title" id="doctor-title">Dr. Sanjay Raisoni</h1>
+        <p class="page-lede">Internal medicine physician and founder of Founders Clinic. Careful with tests, clear about results, and with you for years.</p>
+      </div>
+    </section>
+
+    <section class="doctor-hero" aria-label="Dr. Raisoni: portrait, credentials and training">
+      <div class="wrap">
+        <!-- Background placeholder: Pexels 9506774, fog over Mt. Tamalpais. Portrait supplied by the clinic. -->
+        <div class="doctor-frame scene scene--warm" style="--img: url('../assets/img/care-tamalpais.jpg'); --focus: center 40%">
+          <div class="doctor-frame__portrait scene scene--warm" style="--img: url('../assets/img/physician.jpg'); --focus: center 25%" role="img" aria-label="Dr. Sanjay Raisoni outdoors">
+          </div>
+          <!-- From Dr. Raisoni's LinkedIn profile, December 2026. -->
+          <div class="glass doctor-panel">
+            <h2 class="doctor-panel__title">Credentials</h2>
+            <ul class="doctor-panel__list">
+              <li><strong>Board certified in Internal Medicine</strong><span>American Board of Internal Medicine</span></li>
+              <li><strong>Diplomate in Obesity Medicine</strong><span>American Board of Obesity Medicine</span></li>
+              <li><strong>Master&rsquo;s in clinical informatics management</strong><span>Stanford University School of Medicine</span></li>
+              <li><strong>Certificate in genetics</strong><span>Stanford Department of Genetics</span></li>
+            </ul>
+          </div>
+          <div class="glass doctor-panel">
+            <h2 class="doctor-panel__title">Training and journey</h2>
+            <ol class="doctor-panel__list doctor-panel__list--steps">
+              <li><strong>Kent State University</strong><span>BS, Integrated Life Sciences</span></li>
+              <li><strong>Northeast Ohio Medical University</strong><span>Doctor of Medicine</span></li>
+              <li><strong>Columbia University</strong><span>Medical research director, urology</span></li>
+              <li><strong>Internal medicine residency</strong><span>New Jersey and Staten Island, New York</span></li>
+              <li><strong>Over a decade in practice</strong><span>Hospital medicine, telemedicine and concierge care</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The letter, over slow lines. -->
+    <section class="letter" aria-labelledby="letter-title">
+      <div class="wrap">
+        <h2 class="section-title" id="letter-title">Why I started the practice.</h2>
+        <div class="letter__rule reveal" aria-hidden="true"></div>
+        <div class="letter__body">
+          <p>I started Founders Clinic for people who carry a lot of responsibility and rarely make time for their own health.</p>
+          <p>Most of the serious illnesses of middle age develop quietly, over years. Heart disease, diabetes and many cancers leave signs long before they cause symptoms, if someone is looking carefully, and looking more than once.</p>
+          <p>My work is to find problems early, explain them clearly, and stay with you over the years. I keep the practice small so that I can know each member well: your history, your family, your work, and what you want the next decades to look like.</p>
+          <p>When something doesn't need treatment, I'll tell you that too.</p>
+          <p class="letter__sign">Sanjay Raisoni</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I practice -->
+    <section class="band band--night" aria-labelledby="principles-title">
+      <div class="wrap">
+        <div class="band__head">
+          <h2 class="section-title" id="principles-title">How I practice.</h2>
+        </div>
+        <ul class="cards4">
+          <li class="reveal" style="--i: 0"><span class="num">01</span><h3>Look early, and look again</h3><p>One test is a snapshot. Repeated over years, the same tests show direction, which matters more than any single number.</p></li>
+          <li class="reveal" style="--i: 1"><span class="num">02</span><h3>Explain everything</h3><p>You should leave every review understanding your results as well as I do, and knowing exactly what we are doing about them.</p></li>
+          <li class="reveal" style="--i: 2"><span class="num">03</span><h3>Treat only what needs treating</h3><p>More testing can find more noise. I recommend treatment when the evidence supports it, and say so plainly when it does not.</p></li>
+          <li class="reveal" style="--i: 3"><span class="num">04</span><h3>New ideas, applied carefully</h3><p>Longevity research moves quickly. I follow it closely and bring in what is well supported, conservatively and one step at a time.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Focus areas and credentials -->
+    <section class="band" aria-label="Focus areas and credentials">
+      <div class="wrap pair">
+        <div class="panel reveal">
+          <h2>Focus areas</h2>
+          <dl>
+            <div><dt>Preventive internal medicine</dt><dd>Early detection of cardiovascular and metabolic disease.</dd></div>
+            <div><dt>Longevity research</dt><dd>Emerging approaches, applied conservatively.</dd></div>
+            <div><dt>Metabolic health</dt><dd>Insulin sensitivity, body composition and daily habits.</dd></div>
+            <div><dt>Genetic risk</dt><dd>Genomic results turned into a practical screening plan.</dd></div>
+          </dl>
+        </div>
+        <div class="panel reveal" style="--i: 1">
+          <h2>Training and credentials</h2>
+          <!-- DRAFT: replace with confirmed board certification, training and years in practice -->
+          <dl>
+            <div><dt>Board certification</dt><dd>To be confirmed.</dd></div>
+            <div><dt>Medical training</dt><dd>To be confirmed.</dd></div>
+            <div><dt>Years in practice</dt><dd>To be confirmed.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing closing--light" aria-labelledby="closing-title">
+      <!-- Placeholder: Pexels 12996816, low cloud over the Marin hills -->
+      <div class="closing__bg scene" style="--img: url('../assets/img/pages/physician-closing.jpg')" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="glass-light closing__panel">
+          <h2 class="closing__title" id="closing-title">Start with a conversation.</h2>
+          <a class="button button--dark" href="membership.html#request">Request an introduction</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="mark nav__mark" href="index.html">Founders <span>Clinic</span></a>
+      <nav aria-label="Footer">
+        <ul class="footer__links">
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="tests.html">Tests</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="physician.html" aria-current="page">Physician</a></li>
+        </ul>
+      </nav>
+      <span>San Francisco Bay Area</span>
+      <span>&copy; 2026 Founders Clinic</span>
+    </div>
+    <div class="wrap">
+      <p class="footer__legal">Membership is not health insurance. We recommend that you keep your coverage. Membership is for adults not enrolled in Medicare.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tests — Founders Clinic</title>
+  <meta name="description" content="The 19 tests in a Founders Clinic membership: blood, genetics, heart imaging, fitness and sleep, most done at your home or office.">
+  <meta name="theme-color" content="#F4F0EA">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=Lexend+Exa:wght@200..400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/tests/blood-panel.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation. Shared markup: keep in step across all pages. -->
+  <header class="nav" data-nav>
+    <div class="wrap nav__inner">
+      <a class="mark nav__mark" href="index.html" aria-label="Founders Clinic, home">Founders <span>Clinic</span></a>
+      <div class="nav__actions">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle><span data-menu-label>Menu</span><span class="nav__toggle-icon" aria-hidden="true"></span></button>
+        <a class="button" href="membership.html#request"><span class="nav__cta-long">Request an introduction</span><span class="nav__cta-short">Enquire</span></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" data-menu inert>
+    <nav class="wrap" aria-label="Site">
+      <ul class="menu__list">
+        <li><a class="menu__link" href="index.html">Home</a></li>
+        <li><a class="menu__link" href="how-it-works.html">How it works</a></li>
+        <li><a class="menu__link" href="tests.html" aria-current="page">Tests</a></li>
+        <li><a class="menu__link" href="membership.html">Membership</a></li>
+        <li><a class="menu__link" href="physician.html">Physician</a></li>
+      </ul>
+      <p class="menu__foot"><span>San Francisco Bay Area</span><a href="membership.html#request">Request an introduction</a></p>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- Opening: a full-bleed render of DNA, settling slowly. -->
+    <section class="page-hero" data-hero aria-labelledby="tests-title">
+      <!-- Google DeepMind, "Visualising AI" (Pexels 25626515), free licence -->
+      <div class="page-hero__bg scene" style="--img: url('../assets/img/pages/tests-hero.jpg'); --focus: center 45%" aria-hidden="true"></div>
+      <div class="wrap page-hero__inner">
+        <h1 class="page-title" id="tests-title">What we test.</h1>
+        <p class="page-lede">Nineteen tests, chosen for what they reveal early and repeated through the year. Most are done at your home or office; a few with partners nearby. No MRI or CT.</p>
+      </div>
+    </section>
+
+    <!-- The wheel: every test in turn. -->
+    <section class="wheel-section" aria-label="Every test, one at a time">
+      <div class="wrap">
+        <div class="wheel" data-wheel>
+          <div class="wheel__arc" role="group" aria-label="Choose a test">
+              <button class="wheel__item" type="button" data-group="blood" data-label="Blood and genetics" data-name="Advanced blood panel" data-text="Cardiovascular, metabolic, hormonal and inflammatory markers, drawn at home and repeated through the year." data-img="assets/img/tests/blood-panel.jpg" aria-pressed="false"><img src="assets/img/tests/blood-panel.jpg" alt="" loading="lazy">Advanced blood panel</button>
+              <button class="wheel__item" type="button" data-group="blood" data-label="Blood and genetics" data-name="Multi-cancer early detection" data-text="A blood test that looks for signals shed by many types of cancer, used alongside standard screening." data-img="assets/img/tests/cancer-detection.jpg" aria-pressed="false"><img src="assets/img/tests/cancer-detection.jpg" alt="" loading="lazy">Multi-cancer early detection</button>
+              <button class="wheel__item" type="button" data-group="blood" data-label="Blood and genetics" data-name="Omega-3 balance" data-text="Measures the omega-3 fats in your red blood cells, a marker linked to heart health." data-img="assets/img/tests/omega-3.jpg" aria-pressed="false"><img src="assets/img/tests/omega-3.jpg" alt="" loading="lazy">Omega-3 balance</button>
+              <button class="wheel__item" type="button" data-group="blood" data-label="Blood and genetics" data-name="Whole-genome sequencing" data-text="Your full genome, sequenced once and interpreted for the risks that matter to your care." data-img="assets/img/tests/genome.jpg" aria-pressed="false"><img src="assets/img/tests/genome.jpg" alt="" loading="lazy">Whole-genome sequencing</button>
+              <button class="wheel__item" type="button" data-group="blood" data-label="Blood and genetics" data-name="Hereditary disease screening" data-text="Looks for inherited variants that call for earlier or more frequent screening." data-img="assets/img/tests/hereditary.jpg" aria-pressed="false"><img src="assets/img/tests/hereditary.jpg" alt="" loading="lazy">Hereditary disease screening</button>
+              <button class="wheel__item" type="button" data-group="heart" data-label="Heart and imaging" data-name="Echocardiogram" data-text="An ultrasound of the heart&#x27;s structure and pumping, done where you are with a mobile unit." data-img="assets/img/tests/echocardiogram.jpg" aria-pressed="false"><img src="assets/img/tests/echocardiogram.jpg" alt="" loading="lazy">Echocardiogram</button>
+              <button class="wheel__item" type="button" data-group="heart" data-label="Heart and imaging" data-name="Electrocardiogram" data-text="A recording of your heart&#x27;s electrical rhythm, taken in a few minutes." data-img="assets/img/tests/ecg.jpg" aria-pressed="false"><img src="assets/img/tests/ecg.jpg" alt="" loading="lazy">Electrocardiogram</button>
+              <button class="wheel__item" type="button" data-group="heart" data-label="Heart and imaging" data-name="Carotid ultrasound" data-text="Images the arteries in your neck for early plaque, a window on the health of your arteries." data-img="assets/img/tests/carotid.jpg" aria-pressed="false"><img src="assets/img/tests/carotid.jpg" alt="" loading="lazy">Carotid ultrasound</button>
+              <button class="wheel__item" type="button" data-group="heart" data-label="Heart and imaging" data-name="X-ray" data-text="Mobile X-ray of the chest, bones and joints, arranged where you are when one is needed." data-img="assets/img/tests/x-ray.jpg" aria-pressed="false"><img src="assets/img/tests/x-ray.jpg" alt="" loading="lazy">X-ray</button>
+              <button class="wheel__item" type="button" data-group="heart" data-label="Heart and imaging" data-name="Retinal imaging" data-text="A photograph of the back of the eye, where small blood vessels show early change." data-img="assets/img/tests/retinal.jpg" aria-pressed="false"><img src="assets/img/tests/retinal.jpg" alt="" loading="lazy">Retinal imaging</button>
+              <button class="wheel__item" type="button" data-group="body" data-label="Body and fitness" data-name="VO₂ max" data-text="How much oxygen you use at peak effort, one of the strongest markers of long-term health." data-img="assets/img/tests/vo2-max.jpg" aria-pressed="false"><img src="assets/img/tests/vo2-max.jpg" alt="" loading="lazy">VO₂ max</button>
+              <button class="wheel__item" type="button" data-group="body" data-label="Body and fitness" data-name="DEXA body composition" data-text="Measures muscle, fat and bone density, arranged through a partner near you." data-img="assets/img/tests/dexa.jpg" aria-pressed="false"><img src="assets/img/tests/dexa.jpg" alt="" loading="lazy">DEXA body composition</button>
+              <button class="wheel__item" type="button" data-group="body" data-label="Body and fitness" data-name="Grip strength" data-text="A quick measure of muscular strength that tracks closely with healthy aging." data-img="assets/img/tests/grip.jpg" aria-pressed="false"><img src="assets/img/tests/grip.jpg" alt="" loading="lazy">Grip strength</button>
+              <button class="wheel__item" type="button" data-group="body" data-label="Body and fitness" data-name="Movement analysis" data-text="How you move, balance and carry load, used to guide training and prevent injury." data-img="assets/img/tests/movement.jpg" aria-pressed="false"><img src="assets/img/tests/movement.jpg" alt="" loading="lazy">Movement analysis</button>
+              <button class="wheel__item" type="button" data-group="body" data-label="Body and fitness" data-name="Vitals and physical exam" data-text="Blood pressure, heart rate, weight and a full examination with Dr. Raisoni." data-img="assets/img/tests/vitals.jpg" aria-pressed="false"><img src="assets/img/tests/vitals.jpg" alt="" loading="lazy">Vitals and physical exam</button>
+              <button class="wheel__item" type="button" data-group="daily" data-label="Daily life" data-name="Continuous glucose monitoring" data-text="A small sensor worn for two weeks that shows how your blood sugar responds to food, sleep and exercise." data-img="assets/img/tests/glucose.jpg" aria-pressed="false"><img src="assets/img/tests/glucose.jpg" alt="" loading="lazy">Continuous glucose monitoring</button>
+              <button class="wheel__item" type="button" data-group="daily" data-label="Daily life" data-name="At-home sleep test" data-text="Records breathing and oxygen overnight in your own bed, to check for sleep apnea." data-img="assets/img/tests/sleep.jpg" aria-pressed="false"><img src="assets/img/tests/sleep.jpg" alt="" loading="lazy">At-home sleep test</button>
+              <button class="wheel__item" type="button" data-group="daily" data-label="Daily life" data-name="Neurocognitive testing" data-text="Short digital tests of memory, attention and processing speed, repeated to track change." data-img="assets/img/tests/cognitive.jpg" aria-pressed="false"><img src="assets/img/tests/cognitive.jpg" alt="" loading="lazy">Neurocognitive testing</button>
+              <button class="wheel__item" type="button" data-group="daily" data-label="Daily life" data-name="Hearing test" data-text="A screening of your hearing across frequencies, often overlooked and linked to cognitive health." data-img="assets/img/tests/hearing.jpg" aria-pressed="false"><img src="assets/img/tests/hearing.jpg" alt="" loading="lazy">Hearing test</button>
+          </div>
+          <div class="wheel__stage" aria-live="polite">
+            <span class="wheel__count" data-wheel-count></span>
+            <div class="wheel__caption">
+              <p class="wheel__group" data-wheel-group></p>
+              <h2 class="wheel__name" data-wheel-name></h2>
+              <p class="wheel__text" data-wheel-text></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four areas, each with a slow sphere in its colour. -->
+    <section class="band band--night areas" data-areas aria-labelledby="areas-title">
+      <div class="wrap">
+        <div class="band__head">
+          <h2 class="section-title" id="areas-title">Four areas we watch most closely.</h2>
+          <p>Heart disease, metabolic disease, cancer and cognitive decline develop quietly for years. Each test is chosen to see them sooner.</p>
+        </div>
+        <div class="areas__track">
+          <article class="area" data-area="heart" tabindex="0">
+            <div class="area__visual" style="--img: url('../assets/img/areas/heart.jpg')" aria-hidden="true"></div>
+            <div class="area__body">
+              <h3>Heart and vessels</h3>
+              <p>Plaque, rhythm and pumping, seen directly with imaging rather than inferred from cholesterol alone.</p>
+              <div class="area__more"><div>
+                <div class="area__tests"><span>Echocardiogram</span><span>Carotid ultrasound</span><span>ECG</span><span>Omega-3</span></div>
+              </div></div>
+            </div>
+          </article>
+          <article class="area" data-area="metabolism" tabindex="0">
+            <div class="area__visual" style="--img: url('../assets/img/areas/metabolism.jpg')" aria-hidden="true"></div>
+            <div class="area__body">
+              <h3>Metabolism</h3>
+              <p>How your body handles sugar, fat and muscle, before a fasting glucose would ever show a problem.</p>
+              <div class="area__more"><div>
+                <div class="area__tests"><span>Glucose monitoring</span><span>DEXA</span><span>VO₂ max</span><span>Blood panel</span></div>
+              </div></div>
+            </div>
+          </article>
+          <article class="area" data-area="cancer" tabindex="0">
+            <div class="area__visual" style="--img: url('../assets/img/areas/cancer.jpg')" aria-hidden="true"></div>
+            <div class="area__body">
+              <h3>Cancer risk</h3>
+              <p>Inherited risk and early signals in the blood, used alongside the screening your age calls for.</p>
+              <div class="area__more"><div>
+                <div class="area__tests"><span>Multi-cancer detection</span><span>Genome</span><span>Hereditary screening</span></div>
+              </div></div>
+            </div>
+          </article>
+          <article class="area" data-area="brain" tabindex="0">
+            <div class="area__visual" style="--img: url('../assets/img/areas/brain.jpg')" aria-hidden="true"></div>
+            <div class="area__body">
+              <h3>Brain and sleep</h3>
+              <p>Memory, hearing and sleep, measured early and repeated, because change matters more than any one score.</p>
+              <div class="area__more"><div>
+                <div class="area__tests"><span>Neurocognitive</span><span>Sleep test</span><span>Hearing</span><span>Retinal imaging</span></div>
+              </div></div>
+            </div>
+          </article>
+        </div>
+        <div class="areas__controls">
+          <button type="button" aria-label="Previous area">&larr;</button>
+          <button type="button" aria-label="Next area">&rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Every test, in compact rows. -->
+    <section class="band" aria-labelledby="all-title">
+      <div class="wrap">
+        <div class="band__head">
+          <h2 class="section-title" id="all-title">Every test, in one year.</h2>
+          <p>Dr. Raisoni chooses which tests you need and when. Everything is read by him, against your own history.</p>
+        </div>
+        <div class="test-grid-wrap is-collapsed" data-test-grid>
+          <ul class="test-grid" id="test-grid">
+            <li><img src="assets/img/tests/blood-panel.jpg" alt="" loading="lazy"><strong>Advanced blood panel</strong><span>Heart, metabolic and hormone markers</span></li>
+            <li><img src="assets/img/tests/cancer-detection.jpg" alt="" loading="lazy"><strong>Multi-cancer early detection</strong><span>Signals from many types of cancer</span></li>
+            <li><img src="assets/img/tests/omega-3.jpg" alt="" loading="lazy"><strong>Omega-3 balance</strong><span>Omega-3 fats in your blood</span></li>
+            <li><img src="assets/img/tests/genome.jpg" alt="" loading="lazy"><strong>Whole-genome sequencing</strong><span>Your genome, read for risk</span></li>
+            <li><img src="assets/img/tests/hereditary.jpg" alt="" loading="lazy"><strong>Hereditary disease screening</strong><span>Inherited risk that changes screening</span></li>
+            <li><img src="assets/img/tests/echocardiogram.jpg" alt="" loading="lazy"><strong>Echocardiogram</strong><span>Heart structure and pumping</span></li>
+            <li><img src="assets/img/tests/ecg.jpg" alt="" loading="lazy"><strong>Electrocardiogram</strong><span>Your heart&#x27;s electrical rhythm</span></li>
+            <li><img src="assets/img/tests/carotid.jpg" alt="" loading="lazy"><strong>Carotid ultrasound</strong><span>Early plaque in the neck arteries</span></li>
+            <li><img src="assets/img/tests/x-ray.jpg" alt="" loading="lazy"><strong>X-ray</strong><span>Chest, bones and joints</span></li>
+            <li><img src="assets/img/tests/retinal.jpg" alt="" loading="lazy"><strong>Retinal imaging</strong><span>Small vessels at the back of the eye</span></li>
+            <li><img src="assets/img/tests/vo2-max.jpg" alt="" loading="lazy"><strong>VO₂ max</strong><span>Oxygen use at peak effort</span></li>
+            <li><img src="assets/img/tests/dexa.jpg" alt="" loading="lazy"><strong>DEXA body composition</strong><span>Muscle, fat and bone density</span></li>
+            <li><img src="assets/img/tests/grip.jpg" alt="" loading="lazy"><strong>Grip strength</strong><span>Strength that tracks healthy aging</span></li>
+            <li><img src="assets/img/tests/movement.jpg" alt="" loading="lazy"><strong>Movement analysis</strong><span>Movement, balance and load</span></li>
+            <li><img src="assets/img/tests/vitals.jpg" alt="" loading="lazy"><strong>Vitals and physical exam</strong><span>A full exam with Dr. Raisoni</span></li>
+            <li><img src="assets/img/tests/glucose.jpg" alt="" loading="lazy"><strong>Continuous glucose monitoring</strong><span>Blood sugar, around the clock</span></li>
+            <li><img src="assets/img/tests/sleep.jpg" alt="" loading="lazy"><strong>At-home sleep test</strong><span>Breathing and oxygen overnight</span></li>
+            <li><img src="assets/img/tests/cognitive.jpg" alt="" loading="lazy"><strong>Neurocognitive testing</strong><span>Memory, attention and speed</span></li>
+            <li><img src="assets/img/tests/hearing.jpg" alt="" loading="lazy"><strong>Hearing test</strong><span>Hearing across frequencies</span></li>
+          </ul>
+          <button class="button button--dark" type="button" aria-controls="test-grid" aria-expanded="false">Show all 19 tests</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <!-- Placeholder: Pexels, Mt. Tamalpais in spring -->
+      <div class="closing__bg scene" style="--img: url('../assets/img/pages/tests-closing.jpg')" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="glass closing__panel">
+          <h2 class="closing__title" id="closing-title">Find out which tests are right for you.</h2>
+          <a class="button button--light" href="membership.html#request">Request an introduction</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="mark nav__mark" href="index.html">Founders <span>Clinic</span></a>
+      <nav aria-label="Footer">
+        <ul class="footer__links">
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="tests.html" aria-current="page">Tests</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="physician.html">Physician</a></li>
+        </ul>
+      </nav>
+      <span>San Francisco Bay Area</span>
+      <span>&copy; 2026 Founders Clinic</span>
+    </div>
+    <div class="wrap">
+      <p class="footer__legal">Membership is not health insurance. We recommend that you keep your coverage. Membership is for adults not enrolled in Medicare.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</body>
+</html>

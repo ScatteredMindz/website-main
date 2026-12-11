@@ -1,0 +1,83 @@
+# Founders Clinic — Website Build Plan
+
+Started 2026-12-07. Design reasoning lives in `research/inspiration.md`; this file is the build plan.
+
+## What we're building
+
+A one-page marketing site for Founders Clinic: a physician-led, mostly remote longevity practice for founders and executives in the Bay Area, led by Dr. Sanjay Raisoni.
+
+- **Tone:** natural, warm, serious. Plain declarative copy with no "it's not X, it's Y" constructions and no italic flourishes.
+- **Hero line:** "Medicine is measured in decades."
+- **Central visual idea:** fog clearing. Frosted glass stands in for the marine layer, and things come into focus as you engage with them.
+
+## Stack
+
+Plain HTML, CSS and JavaScript with no build step. Hosts anywhere (Vercel, Netlify) as static files.
+
+```
+index.html
+css/styles.css     design tokens and all styles
+js/main.js         nav state, hero reveal, fog-clear cards, form handling
+assets/video/      hero.mp4 (Pexels 30846616, pending download approval)
+assets/img/        photography (placeholders until real images are chosen)
+```
+
+## Design tokens
+
+| Token | Hex | Source | Use |
+|---|---|---|---|
+| `--fog` | #F4F0EA | Morning marine layer | Page background |
+| `--dawn` | #F0BE9E | Dawn over the Bay | Main accent, glass tint, highlights |
+| `--bridge` | #C65A3C | International Orange, softened | Rare strong accent, key data |
+| `--hills` | #D6A76A | Dry summer hills | Secondary warm tone |
+| `--redwood` | #4A2A20 | Redwood bark | Dark sections |
+| `--water` | #8E9F98 | Pacific and eucalyptus | Cool note, data only |
+| `--ink` | #231B17 | — | Body text |
+
+Type: Inter (variable, with the optical-size axis). Display sizes are large and light with tight tracking. Labels are small, uppercase and spaced.
+
+## Page structure
+
+1. **Hero:** full-bleed fog-over-bridge video. "Founders Clinic" sits on the horizon line and comes slowly into focus. Hero line below it. Glass nav.
+2. **Introduction:** a short editorial statement on fog-white.
+3. **Method:** three cards (Measure, Interpret, Sustain). Images are fogged by default and clear on hover (desktop) or when centered on screen (touch). Text is always sharp.
+4. **Physician:** Dr. Sanjay Raisoni. Outdoor portrait, a letter in his voice, focus areas, and credentials. All copy needs his approval.
+5. **Clinical ecosystem** ("Your clinical ecosystem."): what membership connects you to, in three groups. Brought to you: exam, mobile phlebotomy, mobile imaging (echo, X-ray). Testing and analysis: advanced labs, whole-genome analysis, specialized testing. Ongoing: direct physician access, nutrition and exercise, care coordination through a vetted vendor network. No emergency services are listed. Partner labs are not named until agreements allow it.
+6. **How care reaches you:** the remote and in-person sequence.
+7. **Membership:** a glass request panel over a landscape image. Limited intake.
+8. **Footer.**
+
+Frosted glass (revised after feedback, now used throughout) comes in two shared recipes, both based on the membership panel. `.glass` is for darker imagery with light text; `.glass-light` is for pale imagery with dark text. It's used in the nav, the intro panel over the pinned hero footage, the method card captions, the physician nameplate, the included tiles, the care steps and the membership panel.
+
+### Other pages (added 2026-12-08)
+
+The homepage method cards now reveal detail on hover (a test ring, a results review, an example plan) and link to **How it works**. The nav is a "Menu" button that opens a clear blurred overlay listing every page. Nav, menu and footer markup are repeated in each HTML file, so keep them in step.
+
+Revised the same day after feedback, modelled on Biograph's layouts but in this site's look. The homepage method cards went back to glass captions on the photos, which fold away when the detail is revealed. The inner pages share `js/pages.js` (reveals, the wheel, the areas row, the test grid toggle, the letter waves) and the "Inner page building blocks" section of `css/styles.css`.
+
+- **how-it-works.html:** a full-bleed hero, then three bands (what we measure, what you get access to, how it keeps going). Each band is a trio of photos, some carrying live glass UI: a cycling test pill, a results overview, a plan checklist, a VO₂ trend.
+- **tests.html:** an arc wheel of the 19 tests that advances on its own while on screen, beside a stage with the photo and a glass caption (click or arrow keys to choose). Then a dark row of four areas, each with a slowly turning sphere, and a compact grid of every test behind "Show all".
+- **membership.html:** a sticky plan card with the price, panels for who it suits, what's included, between visits, how joining works and good to know, an "After your first year" trio, and the request form (`#request`).
+- **physician.html:** name, the portrait over a wide landscape, the letter over animated waves, four principles, focus areas and credentials.
+- Inner pages are generated by a script in the session scratchpad; edit the HTML directly from now on.
+- New palette tones for diagrams: `--apricot`, `--ochre`, `--eucalyptus`. Each test group has a tone (`data-group`).
+- The full design is in `docs/superpowers/specs/2026-12-08-multipage-design.md`.
+
+## Motion rules
+
+- Slow and even: 0.8–2.4s with an ease-out curve. No bounce, scale-up or fly-in.
+- `prefers-reduced-motion` disables the video autoplay and all transitions.
+
+## Open items
+
+- [x] Hero video downloaded (Pexels 30846616, free licence), compressed from 15.5 MB to 4.3 MB at 1920px. Still frames are used for the poster and section backgrounds.
+- [x] Type and spacing scale retuned against Biograph's measured sizes (see the `--step-*` tokens in `css/styles.css`).
+- [x] Placeholder photography in place (Pexels 4047146, 6326375, 30742916, 29117203, plus a directory headshot).
+- [ ] Replace placeholders with real photography, starting with a high-resolution headshot the clinic owns. See `assets/img/README.md`.
+- [ ] Get Dr. Raisoni to confirm his bio, credentials and letter. Placeholder copy is marked `DRAFT` in the HTML.
+- [ ] Form delivery: requests are addressed to sanjay@thefounders.clinic, and the domain's mail settings forward that inbox to his Gmail. Until `FORM_ENDPOINT` in `js/main.js` is set (Formspree or Web3Forms), the form opens the visitor's email app with the request pre-filled.
+- [ ] Add Privacy Policy and Terms pages before launch.
+- [ ] Have the clinic confirm the 19 tests on tests.html, and which are done at home or by partners.
+- [ ] Have the clinic confirm the joining details on membership.html (reply time, call length, no charge, start time), which are marked `DRAFT`.
+- [ ] Add a favicon (it currently returns 404).
+- [ ] Peptides are never named on the site. Copy only alludes to emerging longevity research, applied conservatively, so nothing reads as a promise of a specific therapy. Keep it that way in any new copy.

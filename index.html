@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Founders Clinic — Longevity medicine in the Bay Area</title>
+  <meta name="description" content="A physician-led longevity practice for founders and executives in the San Francisco Bay Area, led by Dr. Sanjay Raisoni.">
+  <meta name="theme-color" content="#F4F0EA">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=Lexend+Exa:wght@200..400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-poster.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation: clear glass over the hero, light glass after it. Shared markup: keep in step across all pages. -->
+  <header class="nav" data-nav>
+    <div class="wrap nav__inner">
+      <a class="mark nav__mark" href="index.html" aria-label="Founders Clinic, home">Founders <span>Clinic</span></a>
+      <div class="nav__actions">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle><span data-menu-label>Menu</span><span class="nav__toggle-icon" aria-hidden="true"></span></button>
+        <a class="button" href="membership.html#request"><span class="nav__cta-long">Request an introduction</span><span class="nav__cta-short">Enquire</span></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" data-menu inert>
+    <nav class="wrap" aria-label="Site">
+      <ul class="menu__list">
+        <li><a class="menu__link" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="menu__link" href="how-it-works.html">How it works</a></li>
+        <li><a class="menu__link" href="tests.html">Tests</a></li>
+        <li><a class="menu__link" href="membership.html">Membership</a></li>
+        <li><a class="menu__link" href="physician.html">Physician</a></li>
+      </ul>
+      <p class="menu__foot"><span>San Francisco Bay Area</span><a href="membership.html#request">Request an introduction</a></p>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <!-- Stage: pinned Golden Gate footage, with the introduction scrolling over it in glass -->
+    <div class="stage">
+      <div class="stage__media" aria-hidden="true">
+        <!-- Pexels 30846616 (free licence), compressed to 1920px. Poster is its first frame. -->
+        <video class="stage__video" data-hero-video autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.jpg">
+          <source src="assets/video/hero.mp4" type="video/mp4">
+        </video>
+        <div class="stage__grade"></div>
+        <div class="stage__shade"></div>
+      </div>
+
+      <section class="hero" data-hero aria-labelledby="hero-title">
+        <div class="hero__title">
+          <h1 id="hero-title" class="mark hero__mark">Founders Clinic</h1>
+          <p class="hero__line">Medicine is measured in decades.</p>
+        </div>
+        <a class="hero__scroll" href="#intro">Scroll</a>
+      </section>
+
+      <section class="intro" id="intro" aria-label="About Founders Clinic">
+        <div class="wrap">
+          <div class="glass intro__panel">
+            <p class="intro__statement">A longevity practice for founders and executives in the Bay Area, led by Dr. Sanjay Raisoni.</p>
+            <p class="intro__statement">Most of your care happens remotely, on your schedule. When we need to see you, we come to you. The goal is to keep you strong, clear-headed and active for as many years as possible.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Method: three photo cards with glass captions. Hover (or, on touch, the card nearest the centre)
+         rolls fog over the photo, the caption folds down to its title, and a glass panel shows the step. -->
+    <section class="method" id="method" aria-labelledby="method-title">
+      <div class="wrap">
+        <div class="method__head">
+          <h2 class="section-title" id="method-title">Three parts, repeated over years.</h2>
+          <p>Longevity medicine works on a long horizon. We measure carefully, explain what we find, and adjust your plan as your life and your data change.</p>
+          <a class="text-link method__link" href="how-it-works.html">See how it works</a>
+        </div>
+
+        <div class="steps" data-steps>
+          <!-- Photo slot: assets/img/method-measure.jpg — collection kit on a kitchen table, morning window light -->
+          <article class="step" data-step tabindex="0">
+            <div class="step__frame scene scene--warm" style="--img: url('../assets/img/method-measure.jpg')">
+              <div class="step__reveal" aria-hidden="true">
+                <div class="tests-ring">
+                  <ul class="tests-ring__photos">
+                    <li style="--i: 0; --img: url('../assets/img/tests/blood-panel.jpg')"></li>
+                    <li style="--i: 1; --img: url('../assets/img/tests/vo2-max.jpg')"></li>
+                    <li style="--i: 2; --img: url('../assets/img/tests/genome.jpg')"></li>
+                    <li style="--i: 3; --img: url('../assets/img/tests/echocardiogram.jpg')"></li>
+                    <li style="--i: 4; --img: url('../assets/img/tests/sleep.jpg')"></li>
+                    <li style="--i: 5; --img: url('../assets/img/tests/dexa.jpg')"></li>
+                    <li style="--i: 6; --img: url('../assets/img/tests/glucose.jpg')"></li>
+                    <li style="--i: 7; --img: url('../assets/img/tests/ecg.jpg')"></li>
+                    <li style="--i: 8; --img: url('../assets/img/tests/grip.jpg')"></li>
+                    <li style="--i: 9; --img: url('../assets/img/tests/retinal.jpg')"></li>
+                    <li style="--i: 10; --img: url('../assets/img/tests/omega-3.jpg')"></li>
+                    <li style="--i: 11; --img: url('../assets/img/tests/x-ray.jpg')"></li>
+                  </ul>
+                  <p class="tests-ring__count">20+<span>tests, at home or at work</span></p>
+                </div>
+              </div>
+              <div class="glass-light step__caption">
+                <h3 class="step__title"><span>01</span>Measure</h3>
+                <div class="step__more"><div>
+                  <p class="step__text">A full physical exam, advanced bloodwork and genetic testing, collected at your home or office by a licensed phlebotomist.</p>
+                  <a class="text-link step__link" href="tests.html">See the tests</a>
+                </div></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Photo slot: assets/img/method-interpret.jpg — video consultation, laptop, Bay view through a window -->
+          <article class="step" data-step tabindex="0">
+            <div class="step__frame scene scene--cool" style="--img: url('../assets/img/method-interpret.jpg')">
+              <div class="step__reveal" aria-hidden="true">
+                <div class="glass-light review-panel">
+                  <p class="review-panel__head">Results review<span>By video with Dr. Raisoni</span></p>
+                  <ul class="review-panel__list">
+                    <li style="--d: 0">Heart and vessels</li>
+                    <li style="--d: 1">Metabolism</li>
+                    <li style="--d: 2">Hormones</li>
+                    <li style="--d: 3">Inflammation</li>
+                    <li style="--d: 4">Genetics</li>
+                  </ul>
+                  <p class="review-panel__foot">Every finding explained, in plain language.</p>
+                </div>
+              </div>
+              <div class="glass-light step__caption">
+                <h3 class="step__title"><span>02</span>Interpret</h3>
+                <div class="step__more"><div>
+                  <p class="step__text">You go through every result with Dr. Raisoni by video, with as much time as it takes to understand what it means for you.</p>
+                </div></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Photo slot: assets/img/method-sustain.jpg — runner on a Marin Headlands ridge at dawn -->
+          <article class="step" data-step tabindex="0">
+            <div class="step__frame scene scene--ridge" style="--img: url('../assets/img/method-sustain.jpg')">
+              <div class="step__reveal" aria-hidden="true">
+                <div class="glass-light plan-panel">
+                  <p class="plan-panel__head">An example plan</p>
+                  <ul class="plan-panel__list">
+                    <li style="--d: 0"><strong>Zone 2 training</strong>Three sessions of 45 minutes a week</li>
+                    <li style="--d: 1"><strong>Protein at breakfast</strong>30 grams, every day</li>
+                    <li style="--d: 2"><strong>A steady bedtime</strong>Lights out by 10:30</li>
+                    <li style="--d: 3"><strong>Repeat labs</strong>In three months, reviewed together</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="glass-light step__caption">
+                <h3 class="step__title"><span>03</span>Sustain</h3>
+                <div class="step__more"><div>
+                  <p class="step__text">A plan built around your training, sleep and nutrition, informed by current longevity research and adjusted as the evidence evolves.</p>
+                </div></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Physician. DRAFT: all copy below needs Dr. Raisoni's review and approval. -->
+    <section class="physician" id="physician" aria-labelledby="physician-name">
+      <div class="wrap physician__grid">
+        <!-- Photo: assets/img/physician.jpg, Dr. Raisoni outdoors. -->
+        <div class="physician__portrait scene scene--warm" style="--img: url('../assets/img/physician.jpg'); --focus: center">
+        </div>
+
+        <div class="physician__body">
+          <h2 class="physician__name" id="physician-name">Dr. Sanjay Raisoni</h2>
+          <p class="physician__role">Internal medicine. Founder of Founders Clinic.</p>
+
+          <div class="physician__letter">
+            <p>I started Founders Clinic for people who carry a lot of responsibility and rarely make time for their own health.</p>
+            <p>My work is to find problems early, explain them clearly, and stay with you over the years. When something doesn't need treatment, I'll tell you that too.</p>
+          </div>
+
+          <dl class="physician__focus">
+            <div class="focus-item"><dt>Preventive internal medicine</dt><dd>Early detection of cardiovascular and metabolic disease.</dd></div>
+            <div class="focus-item"><dt>Longevity research</dt><dd>Emerging approaches, applied conservatively.</dd></div>
+            <div class="focus-item"><dt>Metabolic health</dt><dd>Insulin sensitivity, body composition and daily habits.</dd></div>
+            <div class="focus-item"><dt>Genetic risk</dt><dd>Genomic results turned into a practical screening plan.</dd></div>
+          </dl>
+
+          <!-- DRAFT: replace with confirmed board certification, training and years in practice -->
+          <p class="physician__credentials">Credentials to be confirmed.</p>
+          <a class="text-link physician__more" href="physician.html">More about Dr. Raisoni</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinical ecosystem: what membership connects you to, beside a pinned landscape -->
+    <section class="included" aria-labelledby="included-title">
+      <div class="wrap included__grid">
+        <!-- Left column stays in view while the list scrolls past -->
+        <div class="included__aside">
+          <h2 class="section-title" id="included-title">Your clinical ecosystem.</h2>
+          <p class="included__intro">Dr. Raisoni leads your care and connects you with mobile services, specialist labs and vendors we trust. Everything is arranged for you and interpreted in one place.</p>
+          <!-- Placeholder: Pexels 19977231, runner on a coastal trail above the Pacific -->
+          <div class="included__media scene scene--cool" style="--img: url('../assets/img/included-trail.jpg'); --focus: center 85%" aria-hidden="true"></div>
+        </div>
+
+        <div class="included__groups">
+
+          <div class="included__group">
+            <h3 class="included__heading">Brought to you</h3>
+            <dl class="included__list">
+              <div><dt>Physical examination</dt><dd>With Dr. Raisoni, scheduled around your calendar.</dd></div>
+              <div><dt>Mobile phlebotomy</dt><dd>Blood draws at your home or office.</dd></div>
+              <div><dt>Mobile imaging</dt><dd>Echocardiograms, X-rays and other scans, arranged where you are.</dd></div>
+            </dl>
+          </div>
+
+          <div class="included__group">
+            <h3 class="included__heading">Testing and analysis</h3>
+            <dl class="included__list">
+              <div><dt>Advanced lab panels</dt><dd>Cardiovascular, metabolic, hormonal and inflammatory markers, repeated through the year.</dd></div>
+              <div><dt>Whole-genome analysis</dt><dd>Sequenced, interpreted and explained in plain language.</dd></div>
+              <div><dt>Specialized testing</dt><dd>Access to tests that are hard to find elsewhere.</dd></div>
+            </dl>
+          </div>
+
+          <div class="included__group">
+            <h3 class="included__heading">Ongoing</h3>
+            <dl class="included__list">
+              <div><dt>Direct physician access</dt><dd>By video and secure message, between visits.</dd></div>
+              <div><dt>Nutrition and exercise</dt><dd>Detailed assessments and a plan built around your training.</dd></div>
+              <div><dt>Care coordination</dt><dd>A vetted network of specialists and vendors, arranged for you.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How care reaches you: dark glass over a redwood-toned landscape -->
+    <section class="care" id="care" aria-labelledby="care-title">
+      <!-- Placeholder: Pexels 9506774, fog over the Mt. Tamalpais redwoods at golden hour -->
+      <div class="care__bg scene" style="--img: url('../assets/img/care-tamalpais.jpg'); --focus: center 40%" aria-hidden="true"></div>
+      <div class="wrap">
+        <h2 class="section-title" id="care-title">Most of it happens on your schedule.</h2>
+
+        <ol class="care__steps">
+          <li class="glass">
+            <h3>Introduction</h3>
+            <p>A conversation with Dr. Raisoni about your history, your goals and whether the practice is right for you.</p>
+          </li>
+          <li class="glass">
+            <h3>Assessment</h3>
+            <p>A physical exam and sample collection at your home or office.</p>
+          </li>
+          <li class="glass">
+            <h3>Results review</h3>
+            <p>A detailed video consultation covering every finding and what to do about it.</p>
+          </li>
+          <li class="glass">
+            <h3>Ongoing care</h3>
+            <p>Quarterly reviews, repeat testing, and direct access to your physician in between.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Membership: glass request panel over the bridge -->
+    <section class="membership" id="membership" aria-labelledby="membership-title">
+      <!-- Photo slot: assets/img/membership.jpg can replace bridge-wide.jpg -->
+      <div class="membership__bg scene" style="--img: url('../assets/img/bridge-wide.jpg'); --focus: 30% center" aria-hidden="true"></div>
+
+      <div class="wrap">
+        <div class="glass membership__panel">
+          <div class="membership__intro">
+            <h2 class="section-title" id="membership-title">Request an introduction.</h2>
+            <p>Membership is kept deliberately small, so every member has the time and personal attention they need. Tell us a little about yourself and we'll be in touch.</p>
+            <p class="membership__price">$12,500<span>per year</span></p>
+          </div>
+
+          <!-- Requests go to the clinic inbox. See FORM_ENDPOINT in js/main.js. -->
+          <form class="form" data-request-form novalidate>
+            <div class="form__row">
+              <label>Name
+                <input name="name" type="text" autocomplete="name" required>
+              </label>
+              <label>Email
+                <input name="email" type="email" autocomplete="email" required>
+              </label>
+            </div>
+            <label>What would you like to focus on?
+              <textarea name="note" rows="2" placeholder="Optional"></textarea>
+            </label>
+            <div class="form__foot">
+              <button class="button button--light" type="submit">Send request</button>
+              <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="mark nav__mark" href="index.html">Founders <span>Clinic</span></a>
+      <nav aria-label="Footer">
+        <ul class="footer__links">
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="tests.html">Tests</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="physician.html">Physician</a></li>
+        </ul>
+      </nav>
+      <span>San Francisco Bay Area</span>
+      <span>&copy; 2026 Founders Clinic</span>
+    </div>
+    <div class="wrap">
+      <p class="footer__legal">Membership is not health insurance. We recommend that you keep your coverage. Membership is for adults not enrolled in Medicare.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

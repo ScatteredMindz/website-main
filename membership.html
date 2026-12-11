@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Membership — Founders Clinic</title>
+  <meta name="description" content="What Founders Clinic membership includes, how joining works, and how to request an introduction.">
+  <meta name="theme-color" content="#F4F0EA">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=Lexend+Exa:wght@200..400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/pages/membership-opening.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation. Shared markup: keep in step across all pages. -->
+  <header class="nav" data-nav>
+    <div class="wrap nav__inner">
+      <a class="mark nav__mark" href="index.html" aria-label="Founders Clinic, home">Founders <span>Clinic</span></a>
+      <div class="nav__actions">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle><span data-menu-label>Menu</span><span class="nav__toggle-icon" aria-hidden="true"></span></button>
+        <a class="button" href="membership.html#request"><span class="nav__cta-long">Request an introduction</span><span class="nav__cta-short">Enquire</span></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" data-menu inert>
+    <nav class="wrap" aria-label="Site">
+      <ul class="menu__list">
+        <li><a class="menu__link" href="index.html">Home</a></li>
+        <li><a class="menu__link" href="how-it-works.html">How it works</a></li>
+        <li><a class="menu__link" href="tests.html">Tests</a></li>
+        <li><a class="menu__link" href="membership.html" aria-current="page">Membership</a></li>
+        <li><a class="menu__link" href="physician.html">Physician</a></li>
+      </ul>
+      <p class="menu__foot"><span>San Francisco Bay Area</span><a href="membership.html#request">Request an introduction</a></p>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- Opening -->
+    <section class="page-open" aria-labelledby="membership-title">
+      <div class="wrap">
+        <h1 class="page-title" id="membership-title">Membership.</h1>
+        <p class="page-lede">One membership, one physician, and a year of testing and care built around you. Kept deliberately small.</p>
+      </div>
+    </section>
+
+    <!-- The plan stays in view on the left while its details scroll past on the right. -->
+    <section class="plan" aria-label="What membership includes">
+      <div class="wrap plan__grid">
+        <aside class="plan__card" data-tilt>
+          <!-- Placeholder: Pexels 9651438, Half Moon Bay at sunset -->
+          <div class="plan__photo scene scene--warm" style="--img: url('../assets/img/pages/membership-opening.jpg'); --focus: center 55%">
+            <span class="glass-light plan__chip">Limited intake</span>
+          </div>
+          <div class="plan__body">
+            <h2 class="plan__name">Founders Membership</h2>
+            <p class="plan__sub">A year of testing, review and care with Dr. Raisoni</p>
+            <p class="plan__price">Per year<strong>$12,500</strong></p>
+            <p class="plan__plans">Payment plans: <span>annual, quarterly or monthly</span></p>
+            <a class="button button--dark button--shimmer" href="#request">Request an introduction</a>
+            <p class="plan__note">Not insurance. For adults not enrolled in Medicare.</p>
+          </div>
+        </aside>
+
+        <div class="plan__details">
+          <div class="panel reveal">
+            <h2>Made for people who want</h2>
+            <ul class="marks">
+              <li><strong>To know early</strong><span>A complete picture of their health before anything shows up as a symptom.</span></li>
+              <li><strong>One physician who knows them</strong><span>Not a different doctor every visit, and not a portal.</span></li>
+              <li><strong>A plan that fits their life</strong><span>Training, travel and long working weeks included.</span></li>
+            </ul>
+          </div>
+
+          <div class="panel reveal">
+            <h2>What's included</h2>
+            <ul class="inclusions">
+              <li><img src="assets/img/pages/hiw-assessment.jpg" alt="" loading="lazy"><strong>Physical exam at home or work</strong><span>With Dr. Raisoni, scheduled around your calendar</span></li>
+              <li><img src="assets/img/tests/blood-panel.jpg" alt="" loading="lazy"><strong>Advanced blood panels</strong><span>Drawn at home and repeated through the year</span></li>
+              <li><img src="assets/img/tests/genome.jpg" alt="" loading="lazy"><strong>Whole-genome analysis</strong><span>Sequenced once, explained in plain language</span></li>
+              <li><img src="assets/img/tests/echocardiogram.jpg" alt="" loading="lazy"><strong>Mobile imaging</strong><span>Echocardiogram, ultrasound and X-ray where you are</span></li>
+              <li><img src="assets/img/tests/vo2-max.jpg" alt="" loading="lazy"><strong>Fitness and body testing</strong><span>VO₂ max, DEXA and strength, with partners nearby</span></li>
+              <li><img src="assets/img/tests/glucose.jpg" alt="" loading="lazy"><strong>Glucose and sleep at home</strong><span>Continuous glucose monitoring and an at-home sleep test</span></li>
+            </ul>
+            <a class="text-link" href="tests.html" style="margin-top: 1rem; font-size: var(--step-small)">See all 19 tests</a>
+          </div>
+
+          <div class="panel reveal">
+            <h2>Between visits</h2>
+            <ul class="inclusions">
+              <li><img src="assets/img/pages/hiw-introduction.jpg" alt="" loading="lazy"><strong>Direct access to Dr. Raisoni</strong><span>By video and secure message, without a queue</span></li>
+              <li><img src="assets/img/pages/hiw-review.jpg" alt="" loading="lazy"><strong>Results reviews, together</strong><span>Every result explained, at the pace you need</span></li>
+              <li><img src="assets/img/pages/hiw-strength.jpg" alt="" loading="lazy"><strong>Nutrition and training</strong><span>A detailed plan built around how you already train</span></li>
+              <li><img src="assets/img/pages/hiw-anywhere.jpg" alt="" loading="lazy"><strong>Specialists and second opinions</strong><span>Chosen for you, with the introduction made</span></li>
+            </ul>
+          </div>
+
+          <!-- DRAFT: reply time, call length and "no charge" need the clinic's confirmation. -->
+          <div class="panel reveal">
+            <h2>How joining works</h2>
+            <ul class="marks">
+              <li><strong>Request an introduction</strong><span>Tell us a little about yourself. We reply within two working days.</span></li>
+              <li><strong>Speak with Dr. Raisoni</strong><span>A short call about your health and what you want from membership. No charge, no commitment.</span></li>
+              <li><strong>Begin with your assessment</strong><span>If it is a good fit, your first tests are booked around your calendar.</span></li>
+            </ul>
+          </div>
+
+          <div class="panel reveal">
+            <h2>Good to know</h2>
+            <ul class="marks">
+              <li><strong>Keep your insurance</strong><span>Hospital care, prescriptions and some specialist visits still go through your own coverage.</span></li>
+              <li><strong>Not for emergencies</strong><span>For an emergency, call 911. We are there for everything after.</span></li>
+              <li><strong>Bay Area adults</strong><span>For adults in the San Francisco Bay Area who are not enrolled in Medicare.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- After your first year -->
+    <section class="band band--deep" aria-labelledby="after-title">
+      <div class="wrap">
+        <div class="band__head">
+          <h2 class="section-title" id="after-title">After your first year.</h2>
+          <p>Year one sets your baseline. Every year after shows direction: what is improving, what is changing, and where prevention matters most.</p>
+        </div>
+        <ul class="trio">
+          <li class="reveal" style="--i: 0">
+            <!-- Placeholder: Pexels 1415810, open-water swimming -->
+            <div class="trio__media scene scene--warm" style="--img: url('../assets/img/pages/membership-swim.jpg'); --focus: center">
+              <div class="ui ui-trend ui--top" aria-hidden="true">
+                <p class="ui__head">VO₂ max<span>Example member</span></p>
+                <p class="ui-trend__value">44<small>+6 since baseline</small></p>
+                <svg viewBox="0 0 300 80" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="trend-fill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#C65A3C" stop-opacity="0.22"/>
+                      <stop offset="1" stop-color="#C65A3C" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <line class="grid-line" x1="0" y1="20" x2="300" y2="20"/>
+                  <line class="grid-line" x1="0" y1="50" x2="300" y2="50"/>
+                  <path class="area" d="M0 66 C 50 64, 70 56, 100 52 S 160 44, 200 34 S 260 18, 300 14 L 300 80 L 0 80 Z"/>
+                  <path class="trend" pathLength="1" d="M0 66 C 50 64, 70 56, 100 52 S 160 44, 200 34 S 260 18, 300 14"/>
+                </svg>
+                <p class="ui-trend__axis"><span>Baseline</span><span>Month 6</span><span>Month 12</span></p>
+              </div>
+            </div>
+            <h3>Measured against yourself</h3>
+            <p>Each year is compared with the last, so small changes are caught while they are still small.</p>
+          </li>
+          <li class="reveal" style="--i: 1">
+            <!-- Placeholder: Pexels, a training watch in the redwoods -->
+            <div class="trio__media scene scene--warm" style="--img: url('../assets/img/pages/hiw-between.jpg'); --focus: center"></div>
+            <h3>A plan that moves with you</h3>
+            <p>Training blocks, travel and new goals are built in as they come, not once a year.</p>
+          </li>
+          <li class="reveal" style="--i: 2">
+            <!-- Placeholder: Pexels 15888989, a path through Muir Woods -->
+            <div class="trio__media scene scene--warm" style="--img: url('../assets/img/pages/membership-included.jpg'); --focus: center"></div>
+            <h3>The same physician, every year</h3>
+            <p>Dr. Raisoni knows your history, which is what makes each new result meaningful.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Request form: glass over the Marin Headlands. Shares the form script with the homepage. -->
+    <section class="membership" id="request" aria-labelledby="request-title">
+      <!-- Placeholder: Pexels 32476250, the Marin Headlands -->
+      <div class="membership__bg scene" style="--img: url('../assets/img/pages/membership-request.jpg'); --focus: center 60%" aria-hidden="true"></div>
+
+      <div class="wrap">
+        <div class="glass membership__panel">
+          <div class="membership__intro">
+            <h2 class="section-title" id="request-title">Request an introduction.</h2>
+            <p>Tell us a little about yourself and what you would like to focus on. Dr. Raisoni reads every request himself.</p>
+          </div>
+
+          <!-- Requests go to the clinic inbox. See FORM_ENDPOINT in js/main.js. -->
+          <form class="form" data-request-form novalidate>
+            <div class="form__row">
+              <label>Name
+                <input name="name" type="text" autocomplete="name" required>
+              </label>
+              <label>Email
+                <input name="email" type="email" autocomplete="email" required>
+              </label>
+            </div>
+            <label>What would you like to focus on?
+              <textarea name="note" rows="2" placeholder="Optional"></textarea>
+            </label>
+            <div class="form__foot">
+              <button class="button button--light" type="submit">Send request</button>
+              <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="mark nav__mark" href="index.html">Founders <span>Clinic</span></a>
+      <nav aria-label="Footer">
+        <ul class="footer__links">
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="tests.html">Tests</a></li>
+          <li><a href="membership.html" aria-current="page">Membership</a></li>
+          <li><a href="physician.html">Physician</a></li>
+        </ul>
+      </nav>
+      <span>San Francisco Bay Area</span>
+      <span>&copy; 2026 Founders Clinic</span>
+    </div>
+    <div class="wrap">
+      <p class="footer__legal">Membership is not health insurance. We recommend that you keep your coverage. Membership is for adults not enrolled in Medicare.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</body>
+</html>
