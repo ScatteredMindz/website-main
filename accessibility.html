@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility Statement — Founders Clinic</title>
+  <meta name="description" content="Founders Clinic's commitment to an accessible website and how to request help.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F4F0EA">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=Lexend+Exa:wght@200..400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="legal-page">
+
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Navigation. Shared markup: keep in step across all pages. -->
+  <header class="nav nav--solid" data-nav>
+    <div class="wrap nav__inner">
+      <a class="mark nav__mark" href="index.html" aria-label="Founders Clinic, home">Founders <span>Clinic</span></a>
+      <div class="nav__actions">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle><span data-menu-label>Menu</span><span class="nav__toggle-icon" aria-hidden="true"></span></button>
+        <a class="button" href="membership.html#request"><span class="nav__cta-long">Request an introduction</span><span class="nav__cta-short">Enquire</span></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" data-menu inert>
+    <nav class="wrap" aria-label="Site">
+      <ul class="menu__list">
+        <li><a class="menu__link" href="index.html">Home</a></li>
+        <li><a class="menu__link" href="how-it-works.html">How it works</a></li>
+        <li><a class="menu__link" href="tests.html">Tests</a></li>
+        <li><a class="menu__link" href="membership.html">Membership</a></li>
+        <li><a class="menu__link" href="physician.html">Physician</a></li>
+        <li><a class="menu__link" href="legal.html">Legal</a></li>
+      </ul>
+      <p class="menu__foot"><span>San Francisco Bay Area</span><a href="membership.html#request">Request an introduction</a></p>
+    </nav>
+  </div>
+
+  <main id="content" class="legal">
+    <div class="wrap legal__wrap">
+      <!-- DRAFT: remove this notice, the robots noindex tag and every [placeholder] once counsel approves. -->
+      <p class="legal__draft" role="note">Draft for legal review. Not yet in effect.</p>
+      <h1 class="section-title">Accessibility Statement</h1>
+      <p><strong>Effective date:</strong> [Month Day, 2027]</p>
+      <p>The Founders Clinic wants everyone, including people with disabilities, to be able to use our website and services. We design thefounders.clinic to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA.</p>
+      <h2>What we do</h2>
+      <ul>
+      <li>Use clear headings, readable text sizes and strong color contrast</li>
+      <li>Make every page usable with a keyboard alone</li>
+      <li>Add text descriptions to meaningful images and labels to form fields</li>
+      <li>Caption videos we publish and offer transcripts on request</li>
+      <li>Test pages with automated tools and screen readers before publishing</li>
+      <li>Ask our technology vendors, including our patient portal and scheduling providers, to meet the same standard</li>
+      </ul>
+      <h2>Known limitations</h2>
+      <p>Some third-party tools linked from the Site, such as the patient portal, e-signature and payment pages, are run by other companies. We work with them to fix accessibility problems, but we do not control their code. If one of these tools does not work for you, contact us and we will help you another way.</p>
+      <h2>Other ways to reach us</h2>
+      <p>If any part of the Site is hard for you to use, we will give you the information or service another way, such as by phone, by email, in large print or in another format, at no extra cost. In our office, we provide reasonable accommodations, including help completing forms and accessible communication. Please let us know what you need when you schedule.</p>
+      <h2>Feedback and requests</h2>
+      <p>Tell us about any barrier you find, the page you were on, and the best way to reach you. We aim to respond within 2 business days.</p>
+      <p>&#91;Accessibility coordinator: Sanjay Raisoni, MD]<br />
+      Phone: <a href="tel:+14156620965">(415) 662-0965</a> · Email: [<a href="mailto:accessibility@thefounders.clinic">accessibility@thefounders.clinic</a>]<br />
+      Mail:<br />
+      The Founders Clinic, [2100 Webster St, Suite 117], San Francisco, CA [94115]</p>
+      <p>If you use a relay service, dial 711.</p>
+      <h2>Review</h2>
+      <p>We review this statement and test the Site at least once a year, and whenever we make major changes. This statement was last reviewed on [Month Day, 2027].</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="mark nav__mark" href="index.html">Founders <span>Clinic</span></a>
+      <nav aria-label="Footer">
+        <ul class="footer__links">
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="tests.html">Tests</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="physician.html">Physician</a></li>
+        </ul>
+      </nav>
+      <span>San Francisco Bay Area</span>
+      <span>&copy; 2026 Founders Clinic</span>
+    </div>
+    <div class="wrap">
+      <nav class="footer__legal-links" aria-label="Legal">
+        <a href="terms.html">Terms of Use</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="notice-of-privacy-practices.html">Notice of Privacy Practices</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+      <p class="footer__legal">Membership is not health insurance. We recommend that you keep your coverage. Membership is for adults not enrolled in Medicare. For a medical emergency, call 911.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -34,6 +34,7 @@
         <li><a class="menu__link" href="tests.html">Tests</a></li>
         <li><a class="menu__link" href="membership.html">Membership</a></li>
         <li><a class="menu__link" href="physician.html">Physician</a></li>
+        <li><a class="menu__link" href="legal.html">Legal</a></li>
       </ul>
       <p class="menu__foot"><span>San Francisco Bay Area</span><a href="membership.html#request">Request an introduction</a></p>
     </nav>
@@ -56,6 +57,7 @@
         <div class="hero__title">
           <h1 id="hero-title" class="mark hero__mark">Founders Clinic</h1>
           <p class="hero__line">Medicine is measured in decades.</p>
+          <p class="hero__line hero__line--sub">Longevity medicine, practised with the enduring art of caring.</p>
         </div>
         <a class="hero__scroll" href="#intro">Scroll</a>
       </section>
@@ -63,8 +65,8 @@
       <section class="intro" id="intro" aria-label="About Founders Clinic">
         <div class="wrap">
           <div class="glass intro__panel">
-            <p class="intro__statement">A longevity practice for founders and executives in the Bay Area, led by Dr. Sanjay Raisoni.</p>
-            <p class="intro__statement">Most of your care happens remotely, on your schedule. When we need to see you, we come to you. The goal is to keep you strong, clear-headed and active for as many years as possible.</p>
+            <p class="intro__statement">A longevity medicine practice in San Francisco, led by Dr. Sanjay Raisoni.</p>
+            <p class="intro__statement">We see you in our office and by video, and stay in touch through secure messaging in between. The goal is to keep you strong, clear-headed and active for as many years as possible.</p>
           </div>
         </div>
       </section>
@@ -106,7 +108,7 @@
               <div class="glass-light step__caption">
                 <h3 class="step__title"><span>01</span>Measure</h3>
                 <div class="step__more"><div>
-                  <p class="step__text">A full physical exam, advanced bloodwork and genetic testing, collected at your home or office by a licensed phlebotomist.</p>
+                  <p class="step__text">A thorough physical exam and the tests that fit your health and goals, from advanced bloodwork to genetic risk assessment.</p>
                   <a class="text-link step__link" href="tests.html">See the tests</a>
                 </div></div>
               </div>
@@ -132,7 +134,7 @@
               <div class="glass-light step__caption">
                 <h3 class="step__title"><span>02</span>Interpret</h3>
                 <div class="step__more"><div>
-                  <p class="step__text">You go through every result with Dr. Raisoni by video, with as much time as it takes to understand what it means for you.</p>
+                  <p class="step__text">You go through your results with Dr. Raisoni, in person or by video, in a visit long enough to understand what they mean for you.</p>
                 </div></div>
               </div>
             </div>
@@ -173,11 +175,12 @@
 
         <div class="physician__body">
           <h2 class="physician__name" id="physician-name">Dr. Sanjay Raisoni</h2>
-          <p class="physician__role">Internal medicine. Founder of Founders Clinic.</p>
+          <p class="physician__role">Internal medicine and obesity medicine. Founder of Founders Clinic.</p>
 
           <div class="physician__letter">
             <p>I started Founders Clinic for people who carry a lot of responsibility and rarely make time for their own health.</p>
             <p>My work is to find problems early, explain them clearly, and stay with you over the years. When something doesn't need treatment, I'll tell you that too.</p>
+            <p>Every medical visit is with a physician. I plan to practise here in San Francisco for the next 15 to 20 years, so what we learn about your health each year builds on the last.</p>
           </div>
 
           <dl class="physician__focus">
@@ -187,8 +190,18 @@
             <div class="focus-item"><dt>Genetic risk</dt><dd>Genomic results turned into a practical screening plan.</dd></div>
           </dl>
 
-          <!-- DRAFT: replace with confirmed board certification, training and years in practice -->
-          <p class="physician__credentials">Credentials to be confirmed.</p>
+          <!-- Wording follows ABIM's representation guidelines. ABIM does not authorize use of its logo; use its digital badge instead.
+               ABOM is not an ABMS member board: under Cal. Bus. & Prof. Code 651 "board certified" may not be used for it unless the
+               Medical Board of California has approved ABOM. Counsel to confirm before publishing. Verify listings and memberships. -->
+          <ul class="physician__credentials">
+            <li>ABIM Board Certified in Internal Medicine</li>
+            <li>Diplomate, American Board of Obesity Medicine</li>
+            <li>Master's in Clinical Informatics Management, Stanford University</li>
+            <li>About 15 years of clinical experience, including hospital medicine</li>
+            <li>Member, American College of Physicians</li>
+            <li>Member, International Society for Sexual Medicine</li>
+            <li>Member, Longevity Docs</li>
+          </ul>
           <a class="text-link physician__more" href="physician.html">More about Dr. Raisoni</a>
         </div>
       </div>
@@ -200,7 +213,7 @@
         <!-- Left column stays in view while the list scrolls past -->
         <div class="included__aside">
           <h2 class="section-title" id="included-title">Your clinical ecosystem.</h2>
-          <p class="included__intro">Dr. Raisoni leads your care and connects you with mobile services, specialist labs and vendors we trust. Everything is arranged for you and interpreted in one place.</p>
+          <p class="included__intro">Dr. Raisoni leads your care and coordinates the labs, imaging, specialists and services you need. Visits, tests and treatments are billed separately from membership, and we pass outside test charges through with no markup.</p>
           <!-- Placeholder: Pexels 19977231, runner on a coastal trail above the Pacific -->
           <div class="included__media scene scene--cool" style="--img: url('../assets/img/included-trail.jpg'); --focus: center 85%" aria-hidden="true"></div>
         </div>
@@ -208,29 +221,36 @@
         <div class="included__groups">
 
           <div class="included__group">
-            <h3 class="included__heading">Brought to you</h3>
+            <h3 class="included__heading">Clinical focus</h3>
             <dl class="included__list">
-              <div><dt>Physical examination</dt><dd>With Dr. Raisoni, scheduled around your calendar.</dd></div>
-              <div><dt>Mobile phlebotomy</dt><dd>Blood draws at your home or office.</dd></div>
-              <div><dt>Mobile imaging</dt><dd>Echocardiograms, X-rays and other scans, arranged where you are.</dd></div>
+              <div><dt>Cardiovascular health</dt><dd>Individualized risk assessment and prevention.</dd></div>
+              <div><dt>Metabolic health and weight</dt><dd>Sustainable approaches to metabolic risk and weight.</dd></div>
+              <div><dt>Cancer prevention</dt><dd>Evidence-informed screening and risk assessment.</dd></div>
+              <div><dt>Strength and mobility</dt><dd>Preserving physical capability and independence.</dd></div>
+              <div><dt>Hormonal and sexual health</dt><dd>Individualized assessment and guidance.</dd></div>
+              <div><dt>Sleep</dt><dd>Assessment and guidance, with sleep studies by referral.</dd></div>
+              <div><dt>Biological aging</dt><dd>Emerging measures, explained with clinical restraint.</dd></div>
+            </dl>
+            <!-- Founder decision Dec 13: not-yet-ready areas listed as coming in 2027, no details. Counsel to confirm before publishing. -->
+            <p class="included__note">Coming in 2027: brain health, and aesthetic and regenerative medicine.</p>
+          </div>
+
+          <div class="included__group">
+            <h3 class="included__heading">Testing and care</h3>
+            <dl class="included__list">
+              <div><dt>Physical examination</dt><dd>With Dr. Raisoni in our San Francisco office, at a time that suits you.</dd></div>
+              <div><dt>Advanced lab panels</dt><dd>Cardiovascular, metabolic, hormonal and inflammatory markers, chosen for your goals.</dd></div>
+              <div><dt>Genetic risk assessment</dt><dd>Genetic results turned into a practical screening plan.</dd></div>
+              <div><dt>Blood draws and imaging</dt><dd>In our office, at a laboratory or imaging center, or at home when available.</dd></div>
             </dl>
           </div>
 
           <div class="included__group">
-            <h3 class="included__heading">Testing and analysis</h3>
+            <h3 class="included__heading">With your membership</h3>
             <dl class="included__list">
-              <div><dt>Advanced lab panels</dt><dd>Cardiovascular, metabolic, hormonal and inflammatory markers, repeated through the year.</dd></div>
-              <div><dt>Whole-genome analysis</dt><dd>Sequenced, interpreted and explained in plain language.</dd></div>
-              <div><dt>Specialized testing</dt><dd>Access to tests that are hard to find elsewhere.</dd></div>
-            </dl>
-          </div>
-
-          <div class="included__group">
-            <h3 class="included__heading">Ongoing</h3>
-            <dl class="included__list">
-              <div><dt>Direct physician access</dt><dd>By video and secure message, between visits.</dd></div>
-              <div><dt>Nutrition and exercise</dt><dd>Detailed assessments and a plan built around your training.</dd></div>
-              <div><dt>Care coordination</dt><dd>A vetted network of specialists and vendors, arranged for you.</dd></div>
+              <div><dt>Direct physician access</dt><dd>Secure messaging with your physician, with video visits when you need them. Everyday questions about a new symptom, a medication or a test result get the same personal attention as everything else, answered with your history in mind.</dd></div>
+              <div><dt>Health coaching</dt><dd>Up to six sessions a year on stress, resilience and breathwork.</dd></div>
+              <div><dt>Care coordination</dt><dd>Referrals, records and a trusted network of specialists, arranged for you.</dd></div>
             </dl>
           </div>
         </div>
@@ -251,15 +271,15 @@
           </li>
           <li class="glass">
             <h3>Assessment</h3>
-            <p>A physical exam and sample collection at your home or office.</p>
+            <p>A thorough physical exam in our office, with blood draws arranged in the office, at a laboratory or at home when available.</p>
           </li>
           <li class="glass">
             <h3>Results review</h3>
-            <p>A detailed video consultation covering every finding and what to do about it.</p>
+            <p>A detailed consultation, in person or by video, covering your findings and what to do about them.</p>
           </li>
           <li class="glass">
             <h3>Ongoing care</h3>
-            <p>Quarterly reviews, repeat testing, and direct access to your physician in between.</p>
+            <p>Progress reviews at 3, 6 and 9 months, an annual reassessment, and secure messaging with your physician in between.</p>
           </li>
         </ol>
       </div>
@@ -275,7 +295,8 @@
           <div class="membership__intro">
             <h2 class="section-title" id="membership-title">Request an introduction.</h2>
             <p>Membership is kept deliberately small, so every member has the time and personal attention they need. Tell us a little about yourself and we'll be in touch.</p>
-            <p class="membership__price">$12,500<span>per year</span></p>
+            <p class="membership__price">$15,000<span>per year</span></p>
+            <p class="membership__terms">Membership fee. Visits, tests and treatments are billed separately. For adults not enrolled in Medicare. Membership is not health insurance.</p>
           </div>
 
           <!-- Requests go to the clinic inbox. See FORM_ENDPOINT in js/main.js. -->
@@ -295,6 +316,7 @@
               <button class="button button--light" type="submit">Send request</button>
               <p class="form__status" role="status" aria-live="polite" data-form-status></p>
             </div>
+            <p class="form__note">Please don't include medical details here. See our <a href="privacy.html">Privacy Policy</a>.</p>
           </form>
         </div>
       </div>
@@ -317,7 +339,13 @@
       <span>&copy; 2026 Founders Clinic</span>
     </div>
     <div class="wrap">
-      <p class="footer__legal">Membership is not health insurance. We recommend that you keep your coverage. Membership is for adults not enrolled in Medicare.</p>
+      <nav class="footer__legal-links" aria-label="Legal">
+        <a href="terms.html">Terms of Use</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="notice-of-privacy-practices.html">Notice of Privacy Practices</a>
+        <a href="accessibility.html">Accessibility</a>
+      </nav>
+      <p class="footer__legal">Membership is not health insurance. We recommend that you keep your coverage. Membership is for adults not enrolled in Medicare. For a medical emergency, call 911.</p>
     </div>
   </footer>
 

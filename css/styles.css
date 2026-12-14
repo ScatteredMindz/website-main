@@ -429,7 +429,8 @@ textarea:focus-visible {
 .menu.is-open .menu__list li:nth-child(3) { transition-delay: 120ms; }
 .menu.is-open .menu__list li:nth-child(4) { transition-delay: 180ms; }
 .menu.is-open .menu__list li:nth-child(5) { transition-delay: 240ms; }
-.menu.is-open .menu__foot { transition-delay: 320ms; }
+.menu.is-open .menu__list li:nth-child(6) { transition-delay: 300ms; }
+.menu.is-open .menu__foot { transition-delay: 380ms; }
 
 .menu__foot {
   display: flex;
@@ -514,6 +515,7 @@ html.is-menu-open { overflow: hidden; }
   font-size: var(--step-hero-line);
   color: var(--on-dark-soft);
 }
+.hero__line--sub { margin-top: 0.4rem; font-size: var(--step-small); }
 
 
 .hero__scroll {
@@ -976,7 +978,8 @@ html.is-menu-open { overflow: hidden; }
 .focus-item dt { font-weight: 500; }
 .focus-item dd { margin: 0.125rem 0 0; color: var(--ink-soft); }
 
-.physician__credentials { margin-top: 1rem; font-size: var(--step-small); color: var(--ink-soft); }
+.physician__credentials { margin: 1rem 0 0; padding: 0; list-style: none; font-size: var(--step-small); color: var(--ink-soft); }
+.physician__credentials li + li { margin-top: 0.2rem; }
 .physician__more { margin-top: 1.25rem; font-size: var(--step-small); }
 
 @media (max-width: 860px) {
@@ -1158,6 +1161,8 @@ html.is-menu-open { overflow: hidden; }
   letter-spacing: 0;
   color: var(--on-dark-soft);
 }
+.membership__intro .membership__terms { margin-top: 0.5rem; font-size: var(--step-small); color: var(--on-dark-soft); }
+.included__note { margin-top: 0.75rem; font-size: var(--step-small); color: var(--ink-soft); }
 
 @media (max-width: 860px) {
   .membership__panel { grid-template-columns: 1fr; }
@@ -1192,6 +1197,8 @@ html.is-menu-open { overflow: hidden; }
 .form textarea::placeholder { color: rgba(244, 240, 234, 0.45); }
 
 .form__status { margin: 0; font-size: var(--step-small); color: var(--dawn); }
+.form__note { margin: 0; font-size: var(--step-label); color: var(--on-dark-soft); }
+.form__note a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* --------------------------------------------------------------------------
    Footer
@@ -1219,6 +1226,16 @@ html.is-menu-open { overflow: hidden; }
 .footer__links a { transition: color 300ms var(--ease); }
 .footer__links a:hover,
 .footer__links a[aria-current="page"] { color: var(--ink); }
+
+/* Legal links: terms, privacy, notice of privacy practices, accessibility. */
+.footer__legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1.5rem;
+}
+.footer__legal-links a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.footer__legal-links a:hover { text-decoration-color: currentColor; }
 
 .footer__legal {
   margin-top: 1.75rem;
@@ -2132,6 +2149,89 @@ html.is-menu-open { overflow: hidden; }
 .pair dt { font-size: var(--step-small); font-weight: 500; }
 .pair dd { margin: 0.15rem 0 0; font-size: var(--step-small); color: var(--ink-soft); }
 @media (max-width: 760px) { .pair { grid-template-columns: 1fr; } }
+
+/* --------------------------------------------------------------------------
+   Legal pages: terms, privacy, notice of privacy practices, accessibility.
+   Plain reading layout under a solid nav.
+   -------------------------------------------------------------------------- */
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: var(--fog);
+}
+.skip-link:focus { top: 1rem; }
+
+.legal { padding: calc(3.75rem + var(--section) * 0.6) 0 var(--section); }
+
+.legal__wrap { max-width: calc(72ch + var(--gutter) * 2); }
+
+.legal__draft {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--bridge);
+  border-radius: 999px;
+  font-size: var(--step-small);
+  color: #8F3A23;
+}
+
+.legal h1 { max-width: none; margin-bottom: 2rem; }
+
+.legal h2 {
+  margin: 2.5rem 0 0.75rem;
+  font-size: var(--step-h3);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.legal p,
+.legal ul,
+.legal ol,
+.legal table { margin: 0 0 1rem; }
+
+.legal ul,
+.legal ol { padding-left: 1.25rem; }
+.legal li + li { margin-top: 0.35rem; }
+
+.legal a { text-decoration: underline; text-underline-offset: 3px; }
+.legal a:hover { color: var(--bridge); }
+
+.legal a:focus-visible,
+.footer__legal-links a:focus-visible,
+.skip-link:focus-visible {
+  outline: 2px solid var(--bridge);
+  outline-offset: 3px;
+}
+
+.legal table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--step-small);
+}
+.legal th,
+.legal td {
+  padding: 0.6rem 0.75rem 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.legal th { font-weight: 500; }
+
+/* Legal hub: one entry per document. */
+.legal .legal-index { margin: 1.5rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.legal .legal-index li { margin: 0; padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+.legal-index a { font-size: var(--step-h3); font-weight: 500; }
+.legal-index p { margin: 0.35rem 0 0; color: var(--ink-soft); }
+
+@media (max-width: 560px) {
+  .legal table { display: block; overflow-x: auto; }
+}
 
 /* --------------------------------------------------------------------------
    Reduced motion: everything arrives already in focus.
